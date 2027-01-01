@@ -1,13 +1,13 @@
 {% set name = "causal-learn" %}
-{% set version = "0.1.4.7" %}
+{% set version = "0.1.4.9" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 777762d1c599030a4fb9069f7780d6199780c2251f722bd5ed89876291f35cb9
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 0a79677281dfa6e443d1e5a8c2e2cc4d851865e0b6674e7c83f9e300ca18d006
 
 build:
   noarch: python
